@@ -314,7 +314,10 @@ function configurarCalendario() {
         { data: "2026-11-20", nome: "Dia Nacional de Zumbi e da Consciência Negra" },
         { data: "2026-12-25", nome: "Natal" }
     ];
-    const nomeMes = new Intl.DateTimeFormat("pt-BR", { month: "long", year: "numeric" });
+    const nomesMeses = [
+        "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+        "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"
+    ];
     const nomeData = new Intl.DateTimeFormat("pt-BR", {
         day: "numeric",
         month: "long",
@@ -332,8 +335,9 @@ function configurarCalendario() {
             return data.getFullYear() === ano && data.getMonth() === mes;
         });
 
-        titulo.textContent = nomeMes.format(mesAtual);
-        tituloFeriados.textContent = `Feriados em ${nomeMes.format(mesAtual)}`;
+        const nomeMesAno = `${nomesMeses[mes]} ${ano}`;
+        titulo.textContent = nomeMesAno;
+        tituloFeriados.textContent = `Feriados em ${nomeMesAno}`;
         grade.replaceChildren();
         listaFeriados.replaceChildren();
 
