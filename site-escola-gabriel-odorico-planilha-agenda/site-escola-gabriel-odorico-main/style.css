@@ -2041,3 +2041,16 @@ body.texto-ampliado .canais-contato { grid-template-columns:minmax(0,1fr); }
     .mapa-contato iframe { height:360px; min-height:360px; }
     .localizacao-info { padding:22px; }
 }
+
+.rodape.rodape-inicio { grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr); align-items:start; }
+.rodape-informacoes { display:grid; align-content:start; gap:26px; min-width:0; }
+.rodape-inicio .rodape-endereco { min-width:0; }
+.rodape-inicio .endereco-texto p { white-space:normal; line-height:1.6; }
+.rodape-inicio .rodape-mapa { min-width:0; margin:0; }
+.rodape-inicio .rodape-mapa h3 { margin:0 0 12px; font-size:1.1rem; }
+.rodape-inicio .rodape-mapa iframe { height:260px; min-height:260px; border-radius:12px; }
+@media (max-width:700px) {
+    .rodape.rodape-inicio { grid-template-columns:minmax(0,1fr); }
+    .rodape-informacoes { gap:20px; }
+    .rodape-inicio .rodape-mapa iframe { height:230px; min-height:230px; }
+}
